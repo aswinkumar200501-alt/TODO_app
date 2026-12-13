@@ -1,0 +1,56 @@
+[
+    {
+        "id": 2,
+        "name": "gen ai",
+        "description": "solve coding problems",
+        "status": "Pending"
+    },
+    {
+        "id": 3,
+        "name": "GEN AI",
+        "description": "upgrading skills",
+        "status": "Pending"
+    },
+    {
+        "id": 4,
+        "name": "linking",
+        "description": "code linking",
+        "status": "Pending"
+    },
+    {
+        "id": 5,
+        "name": "window",
+        "description": "code activated",
+        "status": "completed"
+    },
+    {
+        "id": 6,
+        "name": "leaen python daily",
+        "description": "practice python",
+        "status": "Pending"
+    },
+    {
+        "id": 6,
+        "name": "learn python",
+        "description": "practice python code",
+        "status": "Pending"
+    },
+    {
+        "id": 7,
+        "name": "GEN ai",
+        "description": "running",
+        "status": "Pending"
+    },
+    {
+        "id": 8,
+        "name": "build project",
+        "description": "python and gen ai",
+        "status": "Pending"
+    },
+    {
+        "id": 9,
+        "name": "service",
+        "description": "checking",
+        "status": "Completed"
+    }
+]
